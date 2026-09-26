@@ -1,0 +1,9 @@
+{
+  "name": "stock-panetone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Inventario web compartido para Pannettone",
+  "scripts": {
+    "start": "node backend/server.js"
+  }
+}

@@ -1,0 +1,53 @@
+body {
+    background-color: #fdf8f5;
+    background-image: linear-gradient(rgba(253, 248, 245, 0.82), rgba(253, 248, 245, 0.82)), url("474463016_1106437627846496_8776457947302711695_n.jpg");
+    background-size: 100% 100%, 55% auto;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Custom scrollbar for a cleaner look */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #fdf8f5; }
+::-webkit-scrollbar-thumb { background: #dfb79e; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #c2734f; }
+
+/* Toast animation */
+@keyframes slideIn {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+.toast-animate { animation: slideIn 0.3s ease-out forwards; }
+
+.stock-button {
+    width: 1.75rem;
+    height: 1.75rem;
+    border: 1px solid #edd5c5;
+    border-radius: 9999px;
+    color: #964634;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.stock-button:hover {
+    background: #f8ece5;
+}
+
+.low-stock-alert {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    padding: 0.25rem 0.6rem;
+    border-radius: 9999px;
+    background: #fff7ed;
+    color: #c2410c;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+@media (max-width: 640px) {
+    body {
+        background-size: 100% 100%, 85% auto;
+    }
+}
